@@ -81,7 +81,7 @@ export default function Footer() {
               </ul>
               <div className="space-y-2 text-white/60 text-sm">
                 <p>42, Nallathambi Main Rd, Pammal, Chennai, Tamil Nadu 600075</p>
-                <p>+91 81481 01025</p>
+                <p>+91 96558 41102</p>
                 <p>info@srividyadental.com</p>
               </div>
             </FadeIn>
@@ -92,7 +92,7 @@ export default function Footer() {
 
       <div className="border-t border-white/10 relative z-10 bg-[#0B172D]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-white/40">
-          <p>42, Nallathambi Main Rd, Pammal, Chennai – 600075 • +91 81481 01025 • info@srividyadental.com</p>
+          <p>42, Nallathambi Main Rd, Pammal, Chennai – 600075 • +91 96558 41102 • info@srividyadental.com</p>
           <p>© {new Date().getFullYear()} Srividya Dental Clinic. All rights reserved.</p>
         </div>
       </div>

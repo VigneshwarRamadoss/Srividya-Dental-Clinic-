@@ -50,7 +50,7 @@ export default function Location() {
                 </div>
                 <div>
                   <h4 className="font-bold text-dark text-sm uppercase tracking-wider mb-1">Contact Us</h4>
-                  <a href="tel:+918148101025" className="block text-dark/70 hover:text-primary transition-colors text-sm font-medium mb-1">+91 81481 01025</a>
+                  <a href="tel:+919655841102" className="block text-dark/70 hover:text-primary transition-colors text-sm font-medium mb-1">+91 96558 41102</a>
                   <a href="mailto:info@srividyadental.com" className="block text-dark/70 hover:text-primary transition-colors text-sm font-medium">info@srividyadental.com</a>
                 </div>
               </div>
